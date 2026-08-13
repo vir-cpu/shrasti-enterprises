@@ -56,6 +56,7 @@ export default function RootLayout({
     >
       {/* THIS runs before anything renders — no flash */}
       <head>
+      <meta name="google-site-verification" content="jzglO0a6bIr6AXY_N1EglUN6ebWCfQJN1f9KakRBZN0" />
       <script
         dangerouslySetInnerHTML={{
           __html: `

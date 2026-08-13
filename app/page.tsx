@@ -1524,7 +1524,7 @@ export default function ShrastiEnterprisesHome() {
       {/* ══════════════════════════════════════════
           CTA BANNER
       ══════════════════════════════════════════ */}
-      <section style={{ background: T.navy, padding: "100px 24px 96px", position: "relative", overflow: "hidden" }}>
+      <section style={{ background: theme === "dark" ? "#0A0A0A" : T.navy, padding: "100px 24px 96px", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0, backgroundImage: `linear-gradient(${T.gold}08 1px, transparent 1px), linear-gradient(to right, ${T.gold}08 1px, transparent 1px)`, backgroundSize: "48px 48px", pointerEvents: "none" }} />
         <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, background: `linear-gradient(90deg, transparent, ${T.gold}, transparent)` }} />
         <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 2, background: `linear-gradient(90deg, transparent, ${T.gold}66, transparent)` }} />
@@ -1538,18 +1538,18 @@ export default function ShrastiEnterprisesHome() {
             Get Factory-Direct Pricing<br />
             <span style={{ backgroundImage: `linear-gradient(90deg, ${T.gold}, ${T.goldLight})`, WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>for Your Next Bulk Order</span>
           </h2>
-          <p style={{ fontSize: 18, color: T.footerText, lineHeight: 1.7, marginBottom: 36, fontWeight: 400 }}>
+          <p style={{ fontSize: 18, color: theme === "dark" ? "#FFFFFF" : T.footerText, lineHeight: 1.7, marginBottom: 36, fontWeight: 400 }}>
             Talk directly to our manufacturing team. No brokers, no delays — just honest pricing and fast dispatch from Haridwar.
           </p>
           <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
             <motion.a whileHover={{ scale: 1.05, y: -2 }} whileTap={{ scale: 0.96 }}
               href="#quote-configurator"
-              style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "16px 36px", borderRadius: 12, background: `linear-gradient(135deg, ${T.gold}, ${T.goldLight})`, color: T.navy, fontWeight: 600, fontSize: 14, letterSpacing: "0.08em", textTransform: "uppercase", textDecoration: "none", boxShadow: `0 8px 32px ${T.goldGlow}` }}>
+              style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "16px 36px", borderRadius: 12, background: `linear-gradient(135deg, ${T.gold}, ${T.goldLight})`, color: theme === "dark" ? "#0A0A0A" : T.navy, fontWeight: 600, fontSize: 14, letterSpacing: "0.08em", textTransform: "uppercase", textDecoration: "none", boxShadow: `0 8px 32px ${T.goldGlow}` }}>
               Configure a Quote →
             </motion.a>
             <motion.a whileHover={{ scale: 1.05, y: -2 }} whileTap={{ scale: 0.96 }}
               href="tel:+918449350005"
-              style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "16px 36px", borderRadius: 12, border: "2px solid rgba(255,255,255,0.2)", background: "rgba(255,255,255,0.07)", color: "#fff", fontWeight: 600, fontSize: 14, letterSpacing: "0.08em", textTransform: "uppercase", textDecoration: "none" }}>
+              style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "16px 36px", borderRadius: 12, border: theme === "dark" ? `1px solid ${T.gold}88` : "2px solid rgba(255,255,255,0.2)", background: theme === "dark" ? "rgba(255,255,255,0.06)" : "rgba(255,255,255,0.07)", color: "#fff", fontWeight: 600, fontSize: 14, letterSpacing: "0.08em", textTransform: "uppercase", textDecoration: "none" }}>
               <svg width={16} height={16} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
               Call +91 84493 50005
             </motion.a>
