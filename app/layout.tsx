@@ -31,8 +31,17 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: 'Shrasti Enterprises - Premium Packaging Solutions',
-  description: 'Industrial grade manufacturer of BOPP tapes, stretch films, and custom poly liners based in SIDCUL Haridwar.',
+  metadataBase: new URL('https://shrastienterprises.com'),
+  title: 'Shrasti Enterprises | Packaging Materials Manufacturer in Haridwar',
+  description: 'Factory-direct BOPP tapes, stretch films, poly bags, and industrial packaging materials manufactured in SIDCUL Haridwar.',
+  alternates: { canonical: '/' },
+  openGraph: {
+    title: 'Shrasti Enterprises | Packaging Materials Manufacturer in Haridwar',
+    description: 'Industrial packaging materials for bulk buyers across North India.',
+    url: '/',
+    siteName: 'Shrasti Enterprises',
+    type: 'website',
+  },
   icons: {
     icon: [
       { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },

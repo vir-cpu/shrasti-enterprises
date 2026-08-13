@@ -370,11 +370,11 @@ export default function ShrastiEnterprisesHome() {
   };
 
   const navLinks = [
-    { href: "#about-plant",        label: "Plant Profile"  },
-    { href: "#product-matrix",     label: "Material Index" },
-    { href: "#logistics-grid",     label: "Dispatch Map"   },
-    { href: "#quote-configurator", label: "Get a Quote"    },
-    { href: "#terms-conditions",   label: "Terms & Conditions" },
+    { href: "/plant-profile",        label: "Plant Profile"  },
+    { href: "/material-index",     label: "Material Index" },
+    { href: "/dispatch-map",     label: "Dispatch Map"   },
+    { href: "/get-a-quote", label: "Get a Quote"    },
+    { href: "/terms-and-conditions",   label: "Terms & Conditions" },
   ];
 
   const pill = (active: boolean) => ({
@@ -496,7 +496,7 @@ export default function ShrastiEnterprisesHome() {
             <motion.a
               whileHover={{ scale: 1.05, boxShadow: `0 6px 24px ${T.blueGlow}` }}
               whileTap={{ scale: 0.96 }}
-              href="#quote-configurator"
+              href="/get-a-quote"
               className="hidden lg:inline-flex"
               style={{
                 background: `linear-gradient(135deg, ${T.blue}, ${T.blueLight})`,
@@ -571,7 +571,7 @@ export default function ShrastiEnterprisesHome() {
             >
               <div style={{ padding: "20px 24px", display: "flex", flexDirection: "column", gap: 4 }}>
                   {navLinks.map(l => (
-                  <a key={l.href} href={l.href} onClick={(e) => { e.preventDefault(); setMobileOpen(false); const id = e.currentTarget.getAttribute("href"); if (!id) return; requestAnimationFrame(() => { document.querySelector(id)?.scrollIntoView({ behavior: "smooth" }); }); }}
+                  <a key={l.href} href={l.href} onClick={() => { setMobileOpen(false); }}
                     style={{ padding: "12px 0", fontSize: 15, fontWeight: 700, color: T.text, textDecoration: "none", borderBottom: `1px solid ${T.divider}`, letterSpacing: "0.04em" }}
                   >{l.label}</a>
                 ))}
@@ -1543,7 +1543,7 @@ export default function ShrastiEnterprisesHome() {
           </p>
           <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
             <motion.a whileHover={{ scale: 1.05, y: -2 }} whileTap={{ scale: 0.96 }}
-              href="#quote-configurator"
+              href="/get-a-quote"
               style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "16px 36px", borderRadius: 12, background: `linear-gradient(135deg, ${T.gold}, ${T.goldLight})`, color: theme === "dark" ? "#0A0A0A" : T.navy, fontWeight: 600, fontSize: 14, letterSpacing: "0.08em", textTransform: "uppercase", textDecoration: "none", boxShadow: `0 8px 32px ${T.goldGlow}` }}>
               Configure a Quote →
             </motion.a>
